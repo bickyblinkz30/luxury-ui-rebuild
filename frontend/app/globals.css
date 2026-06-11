@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Base ──────────────────────────────────────────────── */
+:root {
+  --color-brand-primary:   #26282b;
+  --color-brand-secondary: #303031;
+  --color-brand-accent:    #303236;
+  --color-text-primary:    #ffffff;
+  --color-text-muted:      rgba(255, 255, 255, 0.7);
+  --color-border-subtle:   rgba(255, 255, 255, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  background-color: var(--color-brand-primary);
+  color: var(--color-text-primary);
+  font-family: "Helvetica Now Display", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-brand-primary); }
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.4); }
+
+/* ─── Utilities ─────────────────────────────────────────── */
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+
+  .section-padding {
+    @apply py-[80px] px-0;
+  }
+
+  .container-luxury {
+    @apply max-w-[1200px] mx-auto px-4 md:px-8;
+  }
+
+  /* Frosted glass card */
+  .glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+  }
+
+  /* Gradient text */
+  .text-gradient {
+    background: linear-gradient(135deg, #ffffff 0%, rgba(255,255,255,0.6) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Luxury divider */
+  .divider {
+    @apply h-px bg-gradient-to-r from-transparent via-white/20 to-transparent;
+  }
+
+  /* CTA pill button */
+  .btn-luxury {
+    @apply inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold uppercase tracking-widest
+           border border-white/30 text-white transition-all duration-300
+           hover:bg-white hover:text-[#26282B] hover:border-white;
+  }
+
+  /* Outlined dark button */
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold uppercase tracking-widest
+           border border-white/20 text-white/80 transition-all duration-300
+           hover:border-white/60 hover:text-white;
+  }
+}
+
+/* ─── Swiper overrides ──────────────────────────────────── */
+.swiper-pagination-fraction {
+  @apply text-white text-sm font-light tracking-widest;
+}
+.swiper-button-prev,
+.swiper-button-next {
+  @apply text-white;
+}
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  @apply text-lg;
+}
+
+/* ─── Animations ─────────────────────────────────────────── */
+@keyframes count-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

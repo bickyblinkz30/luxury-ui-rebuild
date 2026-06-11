@@ -1,0 +1,123 @@
+{
+  "site": "socar-petroleum.az",
+  "scraped": "2026-06-11",
+  "title": "Socar Petroleum",
+  "language": "az",
+  "themeColor": "#282828",
+  "navigation": {
+    "topBar": {
+      "phone": "+99412 570 09 01",
+      "email": "office@socar-petroleum.az",
+      "cta": { "label": "Müştəri portalı", "href": "https://www.s-p.az/" }
+    },
+    "mainNav": [
+      {
+        "label": "HAQQIMIZDA",
+        "children": [
+          { "label": "Rəhbərlik", "href": "/az/pages/rehberlik" },
+          { "label": "SOCAR Petroleum QSC", "href": "/az/pages/socar-petroleum-qsc" },
+          { "label": "Xidmət şəbəkəsi", "href": "/az/pages/xidmet-sebekesi" }
+        ]
+      },
+      {
+        "label": "FƏALİYYƏT",
+        "children": [
+          { "label": "Məhsullar", "href": "/az/pages/mehsullar" },
+          { "label": "Yanacaq kartları", "href": "/az/pages/yanacaq-kartlari" },
+          { "label": "Satınalmalara dair elanlar", "href": "/az/articles/satinalmalara-dair-elanlar" },
+          { "label": "SOCAR STQ", "href": "/az/pages/socar-stq" }
+        ]
+      },
+      {
+        "label": "DAVAMLILIQ",
+        "children": [
+          { "label": "SƏTƏM siyasəti", "href": "/az/pages/setem-siyaseti" },
+          { "label": "Keyfiyyət siyasəti", "href": "/az/pages/keyfiyyet-siyaseti" }
+        ]
+      },
+      {
+        "label": "KARYERA",
+        "children": [
+          { "label": "Kadr siyasəti", "href": "/az/pages/kadr-siyaseti" },
+          { "label": "Vakansiyalar", "href": "/az/pages/vakansiyalar" },
+          { "label": "Onlayn müraciət", "href": "/az/pages/onlayn-muraciet" }
+        ]
+      },
+      {
+        "label": "MEDİA",
+        "children": [
+          { "label": "Foto qalereya", "href": "/az/multimedia/foto-qalereya" },
+          { "label": "Video qalereya", "href": "/az/video/video-qalereya" },
+          { "label": "Xəbərlər", "href": "/az/articles/xeberler" }
+        ]
+      },
+      { "label": "ƏLAQƏ", "href": "/az/pages/elaqe" }
+    ]
+  },
+  "sections": [
+    {
+      "id": "hero-slider",
+      "type": "slider",
+      "height": "786px (viewport height)",
+      "slides": 4,
+      "library": "Swiper.js",
+      "controls": ["pagination-fraction", "prev-button", "next-button"]
+    },
+    {
+      "id": "intro",
+      "type": "about",
+      "layout": "2-column (image left, text right)",
+      "height": "760px",
+      "features": ["pattern-bg", "parallax (stellar)", "wow animation"]
+    },
+    {
+      "id": "benefits",
+      "type": "stats-bar",
+      "padding": "50px 0",
+      "columns": 5,
+      "animation": "odometer counter",
+      "stats": [
+        { "icon": "station", "label": "Yanacaq stansiyaları", "value": 56 },
+        { "icon": "storage-tank", "label": "Terminal bazaları", "value": 13 },
+        { "icon": "container", "label": "Modul tipli YDS", "value": 15 },
+        { "icon": "eco", "label": "CNG məntəqələri", "value": 10 },
+        { "icon": "card", "label": "Korporativ müştərilər", "value": 2500 }
+      ]
+    },
+    {
+      "id": "facilities2",
+      "type": "services-grid",
+      "padding": "80px 0",
+      "columns": 3,
+      "animation": "wow fadeInUp",
+      "cards": [
+        { "icon": "location", "title": "Xidmət şəbəkəsi", "desc": "Yaxın və uyğun yanacaqdoldurma stansiyaları" },
+        { "icon": "gasoline-refill", "title": "Məhsullar", "desc": "Şirkətimiz tərəftən müştərilərə təkli olunan yanacaq növləri" },
+        { "icon": "estimate", "title": "CNG kalkulyator", "desc": "Avtomobiliniz üçün CNG qənaət kalkulyatorumuzu sınayın." }
+      ]
+    },
+    {
+      "id": "get-consultation",
+      "type": "cta-dark",
+      "background": "rgb(48, 48, 49)",
+      "paddingTop": "140px",
+      "marginBottom": "140px",
+      "content": { "title": "SOCAR Yanacaq kartları", "subtitle": "Yanacaq kartlara peşəkar yanaşma", "cta": "Müştəri portalı" }
+    },
+    {
+      "id": "recent-posts",
+      "type": "news-grid",
+      "padding": "120px 0 70px 0",
+      "columns": 3,
+      "animation": "wow fadeInUp"
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "background": "rgb(38, 40, 43)",
+      "padding": "70px 0 30px 0",
+      "columns": 2,
+      "socials": ["facebook", "instagram", "linkedin", "youtube"]
+    }
+  ]
+}

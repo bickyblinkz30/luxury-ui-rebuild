@@ -1,0 +1,168 @@
+{
+  "sectionPositions": [
+    {
+      "tag": "SECTION",
+      "classes": "intro",
+      "top": 786,
+      "height": 760,
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "classes": "benefits",
+      "top": 1546,
+      "height": 352,
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "classes": "facilities2",
+      "top": 1898,
+      "height": 403,
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "classes": "get-consultation",
+      "top": 2302,
+      "height": 463,
+      "bg": "rgb(48, 48, 49)"
+    },
+    {
+      "tag": "SECTION",
+      "classes": "recent-posts",
+      "top": 2905,
+      "height": 653,
+      "bg": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "buttons": [],
+  "cards": [
+    {
+      "classes": "fa-solid fa-credit-card card-icon-nav",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px none rgb(255, 255, 255)",
+      "borderRadius": "0px",
+      "width": 11,
+      "height": 21
+    },
+    {
+      "classes": "row align-items-center",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 1185,
+      "height": 760
+    },
+    {
+      "classes": "col-lg-6",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 593,
+      "height": 760
+    },
+    {
+      "classes": "col-lg-6 wow fadeInUp",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 593,
+      "height": 313
+    },
+    {
+      "classes": "col-lg-4 col-md-6 wow fadeInUp",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 395,
+      "height": 243
+    },
+    {
+      "classes": "col-lg-4 col-md-6 wow fadeInUp",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 395,
+      "height": 243
+    },
+    {
+      "classes": "col-lg-4 col-md-6 wow fadeInUp",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 395,
+      "height": 243
+    },
+    {
+      "classes": "col-lg-6 col-md-8 fadeInUp wow",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 593,
+      "height": 323
+    },
+    {
+      "classes": "col-12 wow fadeInUp",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 1185,
+      "height": 73
+    },
+    {
+      "classes": "col-lg-4 wow fadeInUp",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 395,
+      "height": 390
+    },
+    {
+      "classes": "col-lg-4 wow fadeInUp",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 395,
+      "height": 390
+    },
+    {
+      "classes": "col-lg-4 wow fadeInUp",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 395,
+      "height": 390
+    },
+    {
+      "classes": "col-lg-6",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 593,
+      "height": 163
+    },
+    {
+      "classes": "col-lg-6",
+      "bg": "rgba(0, 0, 0, 0)",
+      "padding": "0px 15px 0px 15px",
+      "border": "0px none rgb(38, 40, 43)",
+      "borderRadius": "0px",
+      "width": 593,
+      "height": 163
+    }
+  ]
+}

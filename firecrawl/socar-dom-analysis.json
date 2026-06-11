@@ -1,0 +1,388 @@
+{
+  "cssVars": {
+    "--blue": "#007bff",
+    "--indigo": "#6610f2",
+    "--purple": "#6f42c1",
+    "--pink": "#e83e8c",
+    "--red": "#dc3545",
+    "--orange": "#fd7e14",
+    "--yellow": "#ffc107",
+    "--green": "#28a745",
+    "--teal": "#20c997",
+    "--cyan": "#17a2b8",
+    "--white": "#fff",
+    "--gray": "#6c757d",
+    "--gray-dark": "#343a40",
+    "--primary": "#007bff",
+    "--secondary": "#6c757d",
+    "--success": "#28a745",
+    "--info": "#17a2b8",
+    "--warning": "#ffc107",
+    "--danger": "#dc3545",
+    "--light": "#f8f9fa",
+    "--dark": "#343a40",
+    "--breakpoint-xs": "0",
+    "--breakpoint-sm": "576px",
+    "--breakpoint-md": "768px",
+    "--breakpoint-lg": "992px",
+    "--breakpoint-xl": "1200px",
+    "--font-family-sans-serif": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--font-family-monospace": "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace"
+  },
+  "fonts": [
+    "sans-serif",
+    "\"Helvetica Now Display\", sans-serif",
+    "\"Font Awesome 5 Free\"",
+    "\"Font Awesome 5 Brands\""
+  ],
+  "colors": [
+    "rgb(0, 0, 0)",
+    "rgb(38, 40, 43)",
+    "rgb(255, 255, 255)",
+    "rgb(51, 51, 51)",
+    "rgba(0, 0, 0, 0.7)",
+    "rgb(38, 40, 43) rgb(38, 40, 43) rgb(38, 40, 43) rgba(255, 255, 255, 0.15)",
+    "rgba(255, 255, 255, 0.15) rgb(38, 40, 43) rgb(38, 40, 43)",
+    "rgba(0, 0, 0, 0) rgb(255, 255, 255) rgb(255, 255, 255)",
+    "rgb(38, 40, 43) rgba(0, 0, 0, 0.12) rgb(38, 40, 43) rgb(38, 40, 43)",
+    "rgb(48, 48, 49)",
+    "rgb(48, 50, 54)",
+    "rgba(255, 255, 255, 0.1)"
+  ],
+  "navLinks": [
+    {
+      "text": "",
+      "href": "https://socar-petroleum.az/"
+    },
+    {
+      "text": "office@socar-petroleum.az",
+      "href": "https://socar-petroleum.az/#"
+    },
+    {
+      "text": "Müştəri portalı",
+      "href": "https://www.s-p.az/"
+    },
+    {
+      "text": "HAQQIMIZDA",
+      "href": "https://socar-petroleum.az/#"
+    },
+    {
+      "text": "Rəhbərlik",
+      "href": "https://socar-petroleum.az/az/pages/rehberlik"
+    },
+    {
+      "text": "SOCAR Petroleum QSC",
+      "href": "https://socar-petroleum.az/az/pages/socar-petroleum-qsc"
+    },
+    {
+      "text": "Xidmət şəbəkəsi",
+      "href": "https://socar-petroleum.az/az/pages/xidmet-sebekesi"
+    },
+    {
+      "text": "FƏALİYYƏT",
+      "href": "https://socar-petroleum.az/#"
+    },
+    {
+      "text": "Məhsullar",
+      "href": "https://socar-petroleum.az/az/pages/mehsullar"
+    },
+    {
+      "text": "Yanacaq kartları",
+      "href": "https://socar-petroleum.az/az/pages/yanacaq-kartlari"
+    },
+    {
+      "text": "Satınalmalara dair elanlar",
+      "href": "https://socar-petroleum.az/az/articles/satinalmalara-dair-elanlar"
+    },
+    {
+      "text": "SOCAR STQ",
+      "href": "https://socar-petroleum.az/az/pages/socar-stq"
+    },
+    {
+      "text": "DAVAMLILIQ",
+      "href": "https://socar-petroleum.az/#"
+    },
+    {
+      "text": "SƏTƏM siyasəti",
+      "href": "https://socar-petroleum.az/az/pages/setem-siyaseti"
+    },
+    {
+      "text": "Keyfiyyət siyasəti",
+      "href": "https://socar-petroleum.az/az/pages/keyfiyyet-siyaseti"
+    },
+    {
+      "text": "KARYERA",
+      "href": "https://socar-petroleum.az/#"
+    },
+    {
+      "text": "Kadr siyasəti",
+      "href": "https://socar-petroleum.az/az/pages/kadr-siyaseti"
+    },
+    {
+      "text": "Vakansiyalar",
+      "href": "https://socar-petroleum.az/az/pages/vakansiyalar"
+    },
+    {
+      "text": "Onlayn müraciət",
+      "href": "https://socar-petroleum.az/az/pages/onlayn-muraciet"
+    },
+    {
+      "text": "MEDİA",
+      "href": "https://socar-petroleum.az/#"
+    },
+    {
+      "text": "Foto qalereya",
+      "href": "https://socar-petroleum.az/az/multimedia/foto-qalereya"
+    },
+    {
+      "text": "Video qalereya",
+      "href": "https://socar-petroleum.az/az/video/video-qalereya"
+    },
+    {
+      "text": "Xəbərlər",
+      "href": "https://socar-petroleum.az/az/articles/xeberler"
+    },
+    {
+      "text": "ƏLAQƏ",
+      "href": "https://socar-petroleum.az/az/pages/elaqe"
+    },
+    {
+      "text": "Ətraflı",
+      "href": "https://socar-petroleum.az/"
+    },
+    {
+      "text": "Ətraflı",
+      "href": "https://socar-petroleum.az/"
+    },
+    {
+      "text": "Ətraflı",
+      "href": "https://socar-petroleum.az/"
+    },
+    {
+      "text": "Ətraflı",
+      "href": "https://socar-petroleum.az/"
+    },
+    {
+      "text": "Ətraflı",
+      "href": "https://socar-petroleum.az/"
+    },
+    {
+      "text": "Ətraflı",
+      "href": "https://socar-petroleum.az/"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "H4",
+      "text": "+99412 570 09 01"
+    },
+    {
+      "tag": "H1",
+      "text": ""
+    },
+    {
+      "tag": "H2",
+      "text": ""
+    },
+    {
+      "tag": "H1",
+      "text": ""
+    },
+    {
+      "tag": "H2",
+      "text": ""
+    },
+    {
+      "tag": "H1",
+      "text": ""
+    },
+    {
+      "tag": "H2",
+      "text": ""
+    },
+    {
+      "tag": "H1",
+      "text": ""
+    },
+    {
+      "tag": "H2",
+      "text": ""
+    },
+    {
+      "tag": "H1",
+      "text": ""
+    },
+    {
+      "tag": "H2",
+      "text": ""
+    },
+    {
+      "tag": "H1",
+      "text": ""
+    },
+    {
+      "tag": "H2",
+      "text": ""
+    },
+    {
+      "tag": "H4",
+      "text": "“SOCAR PETROLEUM” QSC"
+    },
+    {
+      "tag": "H4",
+      "text": "Azərbaycan Republikası ərazisində neft terminal bazaları və yanacaqdoldurma məntəqələri vasitəsilə neft məhsulllarının topdan və pərakəndə satışını həyata keçirir."
+    },
+    {
+      "tag": "H4",
+      "text": "Xidmət şəbəkəsi"
+    },
+    {
+      "tag": "H4",
+      "text": "Məhsullar"
+    },
+    {
+      "tag": "H4",
+      "text": "CNG kalkulyator"
+    },
+    {
+      "tag": "H1",
+      "text": "SOCAR Yanacaq kartları"
+    },
+    {
+      "tag": "H4",
+      "text": "Müştəri portalı"
+    },
+    {
+      "tag": "H1",
+      "text": "Xəbərlər"
+    },
+    {
+      "tag": "H3",
+      "text": "+994(12) 570-09-01"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://socar-petroleum.az/images/preloader.gif",
+      "alt": "Socar Petroleum",
+      "width": 60,
+      "height": 60
+    },
+    {
+      "src": "https://socar-petroleum.az/images/logo@4x_white.svg",
+      "alt": "S“SOCAR PETROLEUM” QSC",
+      "width": 153,
+      "height": 50
+    },
+    {
+      "src": "https://socar-petroleum.az/imagen_1200_1200_photos/26/photos26_az_20250723080128.jpg",
+      "alt": "",
+      "width": 1200,
+      "height": 786
+    },
+    {
+      "src": "https://socar-petroleum.az/imagen_1200_1200_photos/26/photos26_az_20250401052315.png",
+      "alt": "",
+      "width": 1200,
+      "height": 786
+    },
+    {
+      "src": "https://socar-petroleum.az/imagen_1200_1200_photos/26/photos26_az_20250401052905.jpg",
+      "alt": "",
+      "width": 1200,
+      "height": 786
+    },
+    {
+      "src": "https://socar-petroleum.az/imagen_1200_1200_photos/26/photos26_az_20250723081603.jpeg",
+      "alt": "",
+      "width": 1200,
+      "height": 786
+    },
+    {
+      "src": "https://socar-petroleum.az/imagen_1200_1200_photos/26/photos26_az_20250723080128.jpg",
+      "alt": "",
+      "width": 1200,
+      "height": 786
+    },
+    {
+      "src": "https://socar-petroleum.az/imagen_1200_1200_photos/26/photos26_az_20250401052315.png",
+      "alt": "",
+      "width": 1200,
+      "height": 786
+    },
+    {
+      "src": "https://socar-petroleum.az/images/sp_4.webp",
+      "alt": "Image",
+      "width": 525,
+      "height": 760
+    },
+    {
+      "src": "https://socar-petroleum.az/images/station-100.png",
+      "alt": "Image",
+      "width": 70,
+      "height": 70
+    },
+    {
+      "src": "https://socar-petroleum.az/images/storage-tank-100.png",
+      "alt": "Image",
+      "width": 70,
+      "height": 70
+    },
+    {
+      "src": "https://socar-petroleum.az/images/container-100.png",
+      "alt": "Image",
+      "width": 70,
+      "height": 70
+    },
+    {
+      "src": "https://socar-petroleum.az/images/eco.png",
+      "alt": "Image",
+      "width": 70,
+      "height": 70
+    },
+    {
+      "src": "https://socar-petroleum.az/images/card-100.png",
+      "alt": "Image",
+      "width": 70,
+      "height": 70
+    },
+    {
+      "src": "https://socar-petroleum.az/images/location-100.png",
+      "alt": "Image",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "src": "https://socar-petroleum.az/images/gasoline-refill-100.png",
+      "alt": "Image",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "src": "https://socar-petroleum.az/images/estimate-100.png",
+      "alt": "Image",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "src": "https://socar-petroleum.az/imageg_350_400_news_23_110_1.jpeg_articles_23.jpg",
+      "alt": "“SOCAR PETROLEUM”da yanğın-taktiki təlim məşqi keçirildi - Video ",
+      "width": 165,
+      "height": 220
+    },
+    {
+      "src": "https://socar-petroleum.az/imageg_350_400_news_23_90_1.png_articles_23.jpg",
+      "alt": "“SOCAR PETROLEUM” Xəzər dənizində “gəmidən gəmiyə” üsulu ilə yanacaq təchizatı əməliyyatlarına start verib",
+      "width": 231,
+      "height": 220
+    },
+    {
+      "src": "https://socar-petroleum.az/imageg_350_400_news_23_89_1.jpg_articles_23.jpg",
+      "alt": "Gəncədə ilk “SOCAR” brendli yanacaqdoldurma stansiyası istifadəyə verilib",
+      "width": 330,
+      "height": 220
+    }
+  ],
+  "title": "Socar Petroleum",
+  "metaDesc": "Socar Petroleum"
+}
